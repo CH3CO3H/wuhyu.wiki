@@ -1,9 +1,10 @@
 使用本输入法请先获取 [rime](http://rime.im/download/)
+
 将 wuhyu.schema.yaml 移动到以下目录:
 
 ## Ubuntu
 
-~/.config/ibus/rime/
+~/.config/ibus/rime/build/
 
 ## Windows
 
