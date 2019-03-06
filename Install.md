@@ -4,7 +4,7 @@
 
 ## Ubuntu
 
-~/.config/ibus/rime/build/
+~/.config/ibus/rime/
 
 ## Windows
 
