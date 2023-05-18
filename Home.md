@@ -66,7 +66,7 @@
    | ui         | uei  |
    | (j,q,x)un  | ven  |
    | un         | uen  |
-   | in/yin     | ien  |
+   | in         | ien  |
    | ing        | ieng |
    | (j,q,x)u   | v    |
    | (j,q,x)uan | van  |
